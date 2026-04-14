@@ -7,5 +7,11 @@ int x;
 
 void input ()
 {
-
+    while (true)
+    {
+        cout << "Masukkan banyaknya elemn pada array (maksimal 10): ";
+        cin >> nPanjang;
+    }
+    
+    
 }
