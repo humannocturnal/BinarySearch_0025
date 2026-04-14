@@ -103,6 +103,14 @@ void binarySearch()
                 low = mid + 1;
             }
         } while (low <= high);
-        
-    } while (ulang == 'Y' || ulang == 'y');
+
+        if (low > high)
+        {
+            cout << "\n[✘] " << x << " tidak ditemukan dalam array\n";
+        } 
+
+        cout << "\ningin mencari lagi? (Y/N): ";
+        cin >> ulang;
+
+    } while (ulang == 'y' || ulang == 'Y');
 }
