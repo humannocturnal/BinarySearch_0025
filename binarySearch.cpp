@@ -11,7 +11,18 @@ void input ()
     {
         cout << "Masukkan banyaknya elemn pada array (maksimal 10): ";
         cin >> nPanjang;
+
+         if (nPanjang <= 10)
+        {
+            break;
+        }
+        else
+        {
+            cout << "\n[1] jumlah elemen tidak boleh lebih dari 10. silahkah coba lagi" << endl;
+        }
     }
-    
-    
+
+    cout << "\n=============================================\n";
+    cout << "                Masukkan elemen array          \n";
+    cout << "===============================================\n";
 }
